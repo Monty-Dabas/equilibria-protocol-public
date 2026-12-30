@@ -12,5 +12,11 @@ jobs:
           node-version: '20'
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: npx hardhat test test/cielPolicy.test.js
+      - run: npx hardhat test test/cielPolicy.test.js test/productionReadiness.test.js
       - run: npx hardhat run scripts/deploy_ciel_test.js --network hardhat
+      - run: npx hardhat run scripts/prepare_sepolia_source_verify.js --network hardhat
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sepolia-exact-source-verification
+          path: sepolia-verification/
+          if-no-files-found: error
