@@ -69,6 +69,17 @@ external calibration and empirical economic validation remain necessary.
 No independent C-IEL consensus, production bridge or mainnet deployment
 is asserted; the v0.7 test script has no production deployment route.
 
+## Product acceptance and exact source verification
+
+- [Sepolia acceptance checklist and production gates](docs/SEPOLIA_PRODUCT_ACCEPTANCE.md).
+- [Exact source input generator](scripts/prepare_sepolia_source_verify.js) compares
+  rebuilt creation payloads against the archived deployment fingerprints before
+  emitting the two standard JSON verification inputs.
+- [Release negative controls](test/productionReadiness.test.js) cover quorum,
+  freshness, cap, allowance, transfer scope and stale-head handling.
+
+This is a testnet acceptance milestone, not a mainnet release.
+
 ## Preserved v0.6 evidence
 
 The original tEQL v0.6 and native v1 vault remain separately scoped.
