@@ -1,0 +1,1297 @@
+{
+  "cases": [
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "47122934ea81fe51a5b19dfbd49c65082d6157baa7e4b169820080fb59dfcbfb",
+        "direction": "EXPAND",
+        "interval": [
+          380,
+          420
+        ],
+        "packet_sha256": "f497a20d97cd38548752e140ba55cb2cfbd9a2a860f4a589b2992d5c588ef41a",
+        "pressure": 400,
+        "radii": [
+          30,
+          30,
+          20
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "99cd42122c42871d619b5d6a06bcdaec9e8c9e54a60e57ff623e46ba1a85fc6c"
+      },
+      "direction": "EXPAND",
+      "id": "robust-expand",
+      "interval": [
+        380,
+        420
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "b5688bbbb0a8bea7d401ed9b858dcb787b1fefbf87300b2c34305fc3ca551f05",
+        "direction": "CONTRACT",
+        "interval": [
+          -420,
+          -380
+        ],
+        "packet_sha256": "f4eafb8275bbc623ae61b803786bc0daac4cda020efa29101a2465b9a4d9bd32",
+        "pressure": -400,
+        "radii": [
+          30,
+          30,
+          20
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "2e4956cefaa6fe9be6ccc484577ba589603c3c72d6713996c9b4b402c2198810"
+      },
+      "direction": "CONTRACT",
+      "id": "robust-contract",
+      "interval": [
+        -420,
+        -380
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          4800,
+          5200
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "9374ba1b0d5cd7ee311c6525bc73da28fd2c17c84b6a9e9cfb3bb15df056b759",
+        "direction": "HOLD",
+        "interval": [
+          20,
+          60
+        ],
+        "packet_sha256": "73b4d216b946d42b09b51c47c74008b26c7679fb68774c9f4d95333444b28f88",
+        "pressure": 40,
+        "radii": [
+          30,
+          30,
+          20
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "7a29ef7a1de21d7d2d67bfe9a531b689df8c610a8a0cab08e5412e47b86479ca"
+      },
+      "direction": "HOLD",
+      "id": "ambiguous-hold",
+      "interval": [
+        20,
+        60
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5020,
+          4980
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "97f19a8f4929ab0a219214ed2ba17f254fefbcfd73143db31dcb2e06bb182bae",
+        "direction": "HOLD",
+        "interval": [
+          25,
+          55
+        ],
+        "packet_sha256": "13c44cf9f9757f7d8a1c6b2177db2bdcdb71567ef1279c95933b8c679deca45d",
+        "pressure": 40,
+        "radii": [
+          29,
+          31,
+          15
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "7a29ef7a1de21d7d2d67bfe9a531b689df8c610a8a0cab08e5412e47b86479ca"
+      },
+      "direction": "HOLD",
+      "id": "touch-deadband",
+      "interval": [
+        25,
+        55
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          15,
+          7,
+          8
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5020,
+          4980
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "71a438b38fce7c74688d9774aac2146fc8533dc34422a51fe25e7d709f6e2219",
+        "direction": "EXPAND",
+        "interval": [
+          370,
+          430
+        ],
+        "packet_sha256": "5cdb1a261d40bc292a9d4e2dd5b76702736c3bad490c5d700a81eda9d04a412c",
+        "pressure": 400,
+        "radii": [
+          30
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "07fbe791974656c742bd139838bd8b7574e86492aca48ad8e3cdb5ff1d1b7110"
+      },
+      "direction": "EXPAND",
+      "id": "sum-demand",
+      "interval": [
+        370,
+        430
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          0
+        ],
+        "mask": 3,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          0
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "08f2a90b8f4ecaf64aa178511188a2d4036f14cdfabd2b91304cbc3891d358ad",
+        "direction": "EXPAND",
+        "interval": [
+          370,
+          430
+        ],
+        "packet_sha256": "fb3fa38ac662f5b7e4a95b785e391577ecf83ab4eada45b9858b3c9868ada129",
+        "pressure": 400,
+        "radii": [
+          30
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "0ef8ad32ef2fb52cabb44a252386fd5bebceb1703cf7379d2d60ba1deb1b6582"
+      },
+      "direction": "EXPAND",
+      "id": "sum-reference",
+      "interval": [
+        370,
+        430
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          0,
+          10
+        ],
+        "mask": 5,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          0,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": true,
+      "certificate": {
+        "certificate_head": "8d47db416ee4ee9231b8ac0d572a6a13a581d43ba23728b47dd24abd8d0515cd",
+        "direction": "EXPAND",
+        "interval": [
+          380,
+          420
+        ],
+        "packet_sha256": "ebb7dca5822068c3523539c52aba6eb49e74742aea6788321bc5a37bb218f617",
+        "pressure": 400,
+        "radii": [
+          20
+        ],
+        "rank_defect": 0,
+        "return": {
+          "first_matches": true,
+          "intertwines": true,
+          "residual_gram": [
+            [
+              0
+            ]
+          ],
+          "second_defect": [
+            [
+              0
+            ]
+          ],
+          "second_matches": true
+        },
+        "tower": "PREFIX_ONLY",
+        "type": "ciel-eql-monetary/1",
+        "typed_head": "bd5f448077a7b01cdd4fd300ea230700202924dc474264d35f7c377aabc28019"
+      },
+      "direction": "EXPAND",
+      "id": "two-direct",
+      "interval": [
+        380,
+        420
+      ],
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          0,
+          10,
+          10
+        ],
+        "mask": 6,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          0,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      }
+    },
+    {
+      "admitted": false,
+      "id": "blind",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          0,
+          0
+        ],
+        "mask": 1,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          0,
+          0
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "blind target; acquire missing observations"
+    },
+    {
+      "admitted": false,
+      "id": "conflict",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          9999,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "evidence conflict"
+    },
+    {
+      "admitted": false,
+      "id": "hidden-route",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "EMK route defect"
+    },
+    {
+      "admitted": false,
+      "id": "singular-route",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "EMK route defect"
+    },
+    {
+      "admitted": false,
+      "id": "hidden-return",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          1,
+          1,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "hidden return defect"
+    },
+    {
+      "admitted": false,
+      "id": "non-symmetric-return",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "self-adjoint returns required"
+    },
+    {
+      "admitted": false,
+      "id": "tower-prefix-defect",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1919
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "Lambda prefix raw ratios"
+    },
+    {
+      "admitted": false,
+      "id": "tower-weak-only",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          2,
+          6,
+          30
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "Lambda prefix normalized ratios"
+    },
+    {
+      "admitted": false,
+      "id": "tower-zero",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "invalid bounded integer vector"
+    },
+    {
+      "admitted": false,
+      "id": "winding-blind",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 1
+      },
+      "reason": "winding changed"
+    },
+    {
+      "admitted": false,
+      "id": "phase-shift",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250001,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x1111111111111111111111111111111111111111111111111111111111111111",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "phase changed"
+    },
+    {
+      "admitted": false,
+      "id": "absent-source",
+      "packet": {
+        "calibration": "0x2222222222222222222222222222222222222222222222222222222222222222",
+        "errors": [
+          10,
+          10,
+          10
+        ],
+        "mask": 7,
+        "phase0": 250000,
+        "phase1": 250000,
+        "readings": [
+          10000,
+          5200,
+          4800
+        ],
+        "returnMap": [
+          2,
+          0,
+          0,
+          3
+        ],
+        "routeA": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "routeB": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "source": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "tower0": [
+          1,
+          1,
+          3,
+          15
+        ],
+        "tower1": [
+          2,
+          8,
+          96,
+          1920
+        ],
+        "winding0": 0,
+        "winding1": 0
+      },
+      "reason": "missing provenance"
+    }
+  ],
+  "counts": {
+    "admitted": 7,
+    "cases": 19,
+    "compatible_grid_points": 3768,
+    "rejected": 12
+  },
+  "scope": "finite synthetic normalized observations; no market or field validation"
+}

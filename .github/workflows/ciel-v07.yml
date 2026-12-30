@@ -1,0 +1,16 @@
+name: C-IEL EQL v0.7 local deployment
+on: [push,pull_request,workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx hardhat test test/cielPolicy.test.js
+      - run: npx hardhat run scripts/deploy_ciel_test.js --network hardhat
