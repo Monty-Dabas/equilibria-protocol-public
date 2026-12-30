@@ -1,0 +1,27 @@
+name: Equilibria recognition test
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B recognition/verify.py > /tmp/eql-certificate.json
+      - run: diff -u recognition/CERTIFICATE.json /tmp/eql-certificate.json
+      - run: python -B recognition/simulate.py > /tmp/eql-simulation.json
+      - run: diff -u recognition/SIMULATION.json /tmp/eql-simulation.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npx hardhat run scripts/deploy_recognition_test.js --network hardhat

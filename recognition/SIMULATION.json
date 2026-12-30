@@ -1,0 +1,136 @@
+{
+  "policies": {
+    "ambiguous_actual_high": {
+      "conventional_interval": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 1200000,
+        "wrong_direction_days": 0
+      },
+      "fixed": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 1200000,
+        "wrong_direction_days": 0
+      },
+      "interval": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 1200000,
+        "wrong_direction_days": 0
+      },
+      "midpoint": {
+        "final_supply": 114714,
+        "nonzero_action_days": 14,
+        "sum_absolute_quantity_mismatch": 855145,
+        "wrong_direction_days": 0
+      }
+    },
+    "ambiguous_actual_low": {
+      "conventional_interval": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 300000,
+        "wrong_direction_days": 0
+      },
+      "fixed": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 300000,
+        "wrong_direction_days": 0
+      },
+      "interval": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 300000,
+        "wrong_direction_days": 0
+      },
+      "midpoint": {
+        "final_supply": 114714,
+        "nonzero_action_days": 14,
+        "sum_absolute_quantity_mismatch": 644855,
+        "wrong_direction_days": 14
+      }
+    },
+    "falling_target": {
+      "conventional_interval": {
+        "final_supply": 90233,
+        "nonzero_action_days": 11,
+        "sum_absolute_quantity_mismatch": 51288,
+        "wrong_direction_days": 0
+      },
+      "fixed": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 300000,
+        "wrong_direction_days": 0
+      },
+      "interval": {
+        "final_supply": 90233,
+        "nonzero_action_days": 11,
+        "sum_absolute_quantity_mismatch": 51288,
+        "wrong_direction_days": 0
+      },
+      "midpoint": {
+        "final_supply": 90233,
+        "nonzero_action_days": 11,
+        "sum_absolute_quantity_mismatch": 51288,
+        "wrong_direction_days": 0
+      }
+    },
+    "rising_target": {
+      "conventional_interval": {
+        "final_supply": 109715,
+        "nonzero_action_days": 10,
+        "sum_absolute_quantity_mismatch": 49772,
+        "wrong_direction_days": 0
+      },
+      "fixed": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 300000,
+        "wrong_direction_days": 0
+      },
+      "interval": {
+        "final_supply": 109715,
+        "nonzero_action_days": 10,
+        "sum_absolute_quantity_mismatch": 49772,
+        "wrong_direction_days": 0
+      },
+      "midpoint": {
+        "final_supply": 109715,
+        "nonzero_action_days": 10,
+        "sum_absolute_quantity_mismatch": 49772,
+        "wrong_direction_days": 0
+      }
+    },
+    "switching_target": {
+      "conventional_interval": {
+        "final_supply": 98668,
+        "nonzero_action_days": 29,
+        "sum_absolute_quantity_mismatch": 415182,
+        "wrong_direction_days": 0
+      },
+      "fixed": {
+        "final_supply": 100000,
+        "nonzero_action_days": 0,
+        "sum_absolute_quantity_mismatch": 450000,
+        "wrong_direction_days": 0
+      },
+      "interval": {
+        "final_supply": 98668,
+        "nonzero_action_days": 29,
+        "sum_absolute_quantity_mismatch": 415182,
+        "wrong_direction_days": 0
+      },
+      "midpoint": {
+        "final_supply": 98668,
+        "nonzero_action_days": 29,
+        "sum_absolute_quantity_mismatch": 415182,
+        "wrong_direction_days": 0
+      }
+    }
+  },
+  "scope": "30 synthetic daily-eligible decisions per case; target true within interval; treasury fully consents",
+  "units": "token atoms, not prices or returns"
+}

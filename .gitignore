@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+deployments/*.local.json
+__pycache__/

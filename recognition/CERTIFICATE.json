@@ -1,0 +1,57 @@
+{
+  "adaptive_synthetic_deck": {
+    "adaptive_worst_case": 2,
+    "candidate_ids": [
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "2-0",
+      "2-1"
+    ],
+    "direction": 0,
+    "lowerBps": -1000,
+    "minimum_fixed_bank": 3,
+    "next_probe": "sector",
+    "status": "acquire",
+    "upperBps": 1000
+  },
+  "counts": {
+    "adaptive_recognition": 20,
+    "directions": 3,
+    "negative_controls": 7,
+    "quorum_pairs": 9,
+    "quote_bounds": 19656,
+    "refinement": 320
+  },
+  "example": {
+    "evidenceHash": "0x59d8506cf82d748a961739521ae2eb103aa4cf15ed50fd84cf9b78682d19b0db",
+    "record": {
+      "candidates": [
+        [
+          "a",
+          1050
+        ],
+        [
+          "b",
+          1100
+        ]
+      ],
+      "epoch": 0,
+      "lowerBps": 500,
+      "observedAt": 100,
+      "provenance": "fixture",
+      "schema": "EQL-recognition-test-v1",
+      "source_contract": "synthetic-v1",
+      "supply": 1000,
+      "upperBps": 1000
+    }
+  },
+  "limitations": [
+    "candidate coverage is externally supplied",
+    "not market stability or field validation",
+    "not EVM execution"
+  ],
+  "scope": "finite synthetic integer and rational replay only",
+  "total": 20015
+}
