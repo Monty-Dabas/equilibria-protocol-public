@@ -1,28 +1,80 @@
-# Equilibria recognition test candidate v0.6
+# Equilibria — C-IEL v0.7
 
-**Public source release — v0.6 testnet-only candidate. No production tokens.**
+**Public source release · tEQL7 testnet candidate · public Sepolia deployment pending.**
 
-Equilibria explores evidence-governed supply control. The current tEQL
-contract is testnet-only; no market, fiat value, financial offer, or
-purchasing-power stability is promised. Legacy contracts are retained only
-for regression tests. The test contract enforces a capped supply, immutable
-2-of-3 report quorum, conservative signed interval policy, cooldown and
-treasury-approved burn.
+Equilibria is an experimental evidence-governed currency and C-IEL settlement
+protocol. The v0.7 implementation is already integrated on the public source
+branch, with a separate capped test token (tEQL7) and settlement contract.
+No production tokens, financial offer, market value, price peg or
+purchasing-power stability are asserted.
+
+## Latest implementation: v0.7
+
+- [C-IEL monetary and transaction gate specification](docs/CIEL_V07.md):
+  recognized observation completeness and consistency, robust entropic
+  interval, full EMK route agreement, symmetric hidden-return guard,
+  four-layer Lambda prefix and lifted-sector checks before monetary action.
+- [Exact scoped mathematics and Python replay in IEL](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/8c1c3408442f5d645293f7a6d8cfbaf2c400ebd6/native_eql/CIEL_MONETARY_V07.md):
+  pinned source provenance, proofs and limits of the specialization.
+- [Frozen cross-language certificate](recognition/CIEL_CERTIFICATE.json):
+  19 synthetic cases (7 admitted, including HOLD; 12 rejected).
+  These are finite engineering certificates, not live market measurements.
+- [Monetary gate](contracts/CielMonetaryGate.sol),
+  [tEQL7 token](contracts/EquilibriaCielTest.sol) and
+  [C-IEL settlement](contracts/IELCielSettlementTest.sol):
+  exact live prebalances, nonce and prior receipt head for native sends.
+  Ethereum serializes competing operations; independent IEL consensus
+  and bridge finality are not established by this rehearsal.
+- [Solidity regression suite](test/cielPolicy.test.js) and
+  [deployment rehearsal workflow](.github/workflows/ciel-v07.yml).
+
+The implementation commit [71168fd](https://github.com/Monty-Dabas/equilibria-protocol-public/commit/71168fdaf52e21d1a784464d71309e5062278e27)
+passed the wallet helper, v0.6 regression and v0.7 local deployment workflows.
+The [v0.7 rehearsal](https://github.com/Monty-Dabas/equilibria-protocol-public/actions/runs/52809910828)
+ran the Solidity gate tests and deployed the token/settlement locally, checking
+receipt status, bytecode and initial state. Local deployment is not Sepolia
+deployment and does not establish any real-world balance.
+
+## Reproduce locally
+
+```sh
+npm ci
+npm test
+npx hardhat run scripts/deploy_ciel_test.js --network hardhat
+```
+
+## Public testnet launch status
+
+Follow [v0.7 deployment instructions](docs/CIEL_V07.md) using a dedicated,
+funded Sepolia test signer, distinct treasury and three reporter public
+addresses, chain ID 11155111 and explicit testnet confirmation. The test
+deployment uses 1,000 initial tEQL7 and a 1,000,000 cap; these figures are
+test-only, not final production allocations.
+
+No official Sepolia contract address, verified public transaction or
+production launch is asserted until independently checked receipts exist.
+Never share recovery phrases or private keys. External security audit,
+external calibration and empirical economic validation remain necessary.
+No production deployment route is offered by the v0.7 test script.
+
+## Preserved v0.6 evidence
+
+The original tEQL v0.6 and native v1 vault remain separately scoped.
+The v0.6 test contract enforces a capped supply, immutable 2-of-3 report
+quorum, conservative signed interval policy, cooldown and treasury-approved
+burn. Legacy code and historical frozen evidence remain unchanged.
 
 - [Scoped mathematics and source references](docs/RECOGNITION_MONETARY_POLICY.md)
 - [Exact finite replay](recognition/CERTIFICATE.json)
 - [Synthetic control comparisons](recognition/SIMULATION.json)
-- [Testnet launch instructions](docs/RECOGNITION_TESTNET_LAUNCH.md)
+- [v0.6 testnet launch instructions](docs/RECOGNITION_TESTNET_LAUNCH.md)
 
-Review and local reproduction:
-    npm ci
-    python -B recognition/verify.py
-    python -B recognition/simulate.py
-    npm test
-    npx hardhat run scripts/deploy_recognition_test.js --network hardhat
+```sh
+python -B recognition/verify.py
+python -B recognition/simulate.py
+npx hardhat run scripts/deploy_recognition_test.js --network hardhat
+```
 
-The local chain is ephemeral. No public deployment is asserted.
-External security audit and empirical economic validation remain necessary.
-This standalone release contains no inherited Git history or secret key material.
-Rights and licensing remain subject to the owner's approval; no new license
-grant is made by publishing this source snapshot.
+This standalone release contains no inherited private Git history.
+Rights and licensing remain subject to the owner's approval; no new
+license grant is made by publishing this source snapshot.
