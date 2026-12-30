@@ -6,8 +6,14 @@ deployment, new mint, wallet signature or real ETH expenditure is enabled here.
 ## Current public evidence
 
 - [Token tracker](https://sepolia.etherscan.io/token/0x177d03a42a143bd4174998f2498401966041a412):
-  indexed initial mint 1,000 tEQL7 and one holder at review; no subsequent
-  holder-to-holder transfer observed.
+  indexed initial mint 1,000 tEQL7 and two holders after the first transfer.
+- [First holder-to-holder transfer](https://sepolia.etherscan.io/tx/0x1f1cc5eae6d3a466a86662c22eb93ee6555c57b669c981ffd5a4a82117833d4f):
+  success, 1 tEQL7 from `0x27705dcD4FC493Db163977bdD6b18080ed858e00`
+  to `0x242e2C2A02877C0cB8F1206ED4fA7781fE162532`, block 12444911,
+  30 December 2026 20:23:36 UTC (31 December 01:53:36 IST). Explorer showed
+  three confirmations at observation, not finalized. Fee 0.000211464105591024
+  SepETH, native value zero. Indexed mint/transfer events imply 999 and 1 tEQL7;
+  total supply unchanged. Ordinary ERC-20 transfer, not a native C-IEL receipt.
 - [Settlement deployment](https://sepolia.etherscan.io/tx/0xb727efeb97de7d876efab48d8d6700ff17fb14411b8be40cf154dafba3dbc124):
   successful creation; 30 confirmations at review, marked safe by the explorer.
   This is a point-in-time observation, not a proof of finality.
@@ -41,7 +47,7 @@ redeploy. Distinguish exact local match from explorer acceptance.
 
 ## Live product acceptance sequence (Sepolia only)
 
-1. Verify token balance and deployed settlement asset against their known
+1. **Holder-to-holder transfer passed (receipt success, finality pending).** Verify token balance and deployed settlement asset against their known
    public addresses. Import tEQL7 in the test wallet. Send exactly 1 tEQL7
    from Account 2 to the owner-controlled Account 1, then check the receipt,
    participant addresses, token contract and balance deltas. Owner signs.
