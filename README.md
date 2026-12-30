@@ -1,6 +1,6 @@
 # Equilibria — C-IEL v0.7
 
-**Public source release · tEQL7 testnet candidate · public Sepolia deployment pending.**
+**Public source release · tEQL7 and C-IEL settlement deployed on Sepolia · test-only.**
 
 Equilibria is an experimental evidence-governed currency and C-IEL settlement
 protocol. The v0.7 implementation is already integrated on the public source
@@ -32,8 +32,8 @@ The implementation commit [71168fd](https://github.com/Monty-Dabas/equilibria-pr
 passed the wallet helper, v0.6 regression and v0.7 local deployment workflows.
 The [v0.7 rehearsal](https://github.com/Monty-Dabas/equilibria-protocol-public/actions/runs/52809910828)
 ran the Solidity gate tests and deployed the token/settlement locally, checking
-receipt status, bytecode and initial state. Local deployment is not Sepolia
-deployment and does not establish any real-world balance.
+receipt status, bytecode and initial state. The subsequent public Sepolia
+deployment receipts are recorded below; neither establishes real monetary value.
 
 ## Reproduce locally
 
@@ -43,19 +43,31 @@ npm test
 npx hardhat run scripts/deploy_ciel_test.js --network hardhat
 ```
 
-## Public testnet launch status
+## Public Sepolia testnet launch — 31 December 2026 (IST)
 
-Follow [v0.7 deployment instructions](docs/CIEL_V07.md) using a dedicated,
-funded Sepolia test signer, distinct treasury and three reporter public
-addresses, chain ID 11155111 and explicit testnet confirmation. The test
-deployment uses 1,000 initial tEQL7 and a 1,000,000 cap; these figures are
-test-only, not final production allocations.
+Both v0.7 contracts were deployed successfully on chain ID 11155111 from the
+[test deployment account](https://sepolia.etherscan.io/address/0x27705dcD4FC493Db163977bdD6b18080ed858e00).
+The initial mint is 1,000 tEQL7; the test-only cap is 1,000,000 tEQL7.
 
-No official Sepolia contract address, verified public transaction or
-production launch is asserted until independently checked receipts exist.
+| Contract | Public contract address | Successful deployment receipt | Block |
+| --- | --- | --- | --- |
+| tEQL7 token | [0x177d03a42a143bd4174998f2498401966041a412](https://sepolia.etherscan.io/address/0x177d03a42a143bd4174998f2498401966041a412) | [0x7c1ca1eb…f5996](https://sepolia.etherscan.io/tx/0x7c1ca1ebe665483057a11a16888bbd1e1434ac87af1789a9574297524f4f5996) | 12444731 |
+| C-IEL settlement | [0xad3c6df363de19ca863adddc629f725eb15fc5e9](https://sepolia.etherscan.io/address/0xad3c6df363de19ca863adddc629f725eb15fc5e9) | [0xb727efeb…bc124](https://sepolia.etherscan.io/tx/0xb727efeb97de7d876efab48d8d6700ff17fb14411b8be40cf154dafba3dbc124) | 12444777 |
+
+Public explorer receipts were checked for successful contract creation.
+The deployment-side replay reported that both deployed runtime bytecodes
+matched the expected compiled runtime (including immutable values).
+At the first settlement receipt observation its block was not yet finalized;
+receipt success is not itself a finality proof. Explorer source-code
+verification and independently verified public test transfers remain pending.
+The initial mint belongs to the test deployment account, not a final
+production founder or company allocation.
+
+See [v0.7 deployment instructions](docs/CIEL_V07.md) for reproducibility.
 Never share recovery phrases or private keys. External security audit,
 external calibration and empirical economic validation remain necessary.
-No production deployment route is offered by the v0.7 test script.
+No independent C-IEL consensus, production bridge or mainnet deployment
+is asserted; the v0.7 test script has no production deployment route.
 
 ## Preserved v0.6 evidence
 
