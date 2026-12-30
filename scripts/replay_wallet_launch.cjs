@@ -1,0 +1,14 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const hre=require(process.cwd()+'/node_modules/hardhat');const {ethers}=hre;
+(async()=>{const [treasury,recipient,...reporters]=await ethers.getSigners();const addresses=reporters.slice(0,3).map(a=>a.address);const artifact=require(process.cwd()+'/artifacts/contracts/EquilibriaRecognitionTest.sol/EquilibriaRecognitionTest.json');const factory=new ethers.ContractFactory(artifact.abi,artifact.bytecode,treasury);
+const el={};let sent=0, chain="0xaa36a7";const provider={request:async({method,params=[]})=>{if(method==="eth_chainId")return chain;if(method==="eth_requestAccounts"||method==="eth_accounts")return [treasury.address];if(method==="eth_sendTransaction"){sent++;let q={...params[0]};delete q.chainId;delete q.from;return (await treasury.sendTransaction(q)).hash}if(method==="eth_estimateGas"){let q={...params[0]};delete q.chainId;return hre.network.provider.send(method,[q])}return hre.network.provider.send(method,params);},on(){}};
+const d={getElementById:id=>el[id]??=( {value:"",textContent:"",disabled:false,addEventListener:(_,f)=>el[id].click=f})};const ctx=vm.createContext({document:d,window:{ethereum:provider},setTimeout,console});vm.runInContext(fs.readFileSync(process.cwd()+'/docs/launch/artifact.js','utf8')+fs.readFileSync(process.cwd()+'/docs/launch/launch.js','utf8'),ctx);
+for(let i=0;i<3;i++)d.getElementById('r'+(i+1)).value=addresses[i];d.getElementById('recipient').value=recipient.address;
+await el.connect.click();assert.match(el.connected.textContent,/Sepolia confirmed/);
+await el.deploy.click();assert.match(el.deployment.textContent,/Verified Sepolia deployment/,el.deployment.textContent);
+await el.transfer.click();assert.match(el.result.textContent,/Verified: 1 tEQL transfer/,el.result.textContent);
+assert.equal(sent,2);const rec=await ethers.provider.getTransactionReceipt(el.deployHash.value);const token=factory.attach(rec.contractAddress);assert.equal(await token.balanceOf(recipient.address),ethers.parseEther("1"));
+const saved=el.transferHash.value;el.transferHash.value=el.deployHash.value;await el.verifyTransfer.click();assert.match(el.result.textContent,/mismatch|Invalid public address/);el.transferHash.value=saved;
+chain="0x1";await el.transfer.click();assert.match(el.result.textContent,/Wrong network/);assert.equal(sent,2);
+console.log("PASS local end-to-end: deployment, runtime, exact transfer, incorrect receipt rejection, mainnet refusal. Chain override is simulation only.");
+})().catch(e=>{console.error(e);process.exitCode=1});
