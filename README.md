@@ -8,6 +8,33 @@ branch, with a separate capped test token (tEQL7) and settlement contract.
 No production tokens, financial offer, market value, price peg or
 purchasing-power stability are asserted.
 
+## A flagship of the Celextrix ecosystem
+
+**Money that asks for evidence before changing its supply.** Equilibria is the proposed economic layer alongside Recognition AI (intelligence), C-IEL (trust and settlement), and Relational Internet / SETU (communication). The Recognition Framework supplies the mathematical foundation. Equilibria is a public-facing way to explore that foundation through a wallet and executable contracts.
+
+### Why it matters, in plain language
+
+- **No separate mining farms:** tEQL7 uses Ethereum's existing proof-of-stake network. Unlike Bitcoin's proof-of-work model, it requires no dedicated mining network. Its own transaction energy and comparative gas costs have not yet been measured; it still consumes shared network resources.
+- **Evidence before issuance:** Bitcoin follows a predetermined issuance schedule; conventional fiat-backed stablecoins depend on issuer and reserve arrangements. Equilibria instead tests reported evidence against explicit mathematical gates before bounded supply adjustments.
+- **Permission to do nothing:** inconsistent or insufficient evidence can prevent monetary action. A HOLD is a valid outcome, not a failure.
+- **Bounded changes:** the test contract has a supply cap, adjustment limits and a two-of-three reporter quorum. These controls do not guarantee stable prices or honest external data.
+- **Checkable settlement:** C-IEL checks balances, transaction sequence and prior receipt state. Ethereum currently supplies consensus; this is not an independent blockchain.
+- **Transparent implementation:** public code, reproducible certificates and deployment receipts let developers inspect the actual rules rather than rely on marketing.
+
+### When the flagship technologies work together
+
+| Layer | Role in the proposed integrated ecosystem |
+| --- | --- |
+| Recognition mathematics | Defines the rules and consistency checks |
+| Recognition AI | Evaluates information and identifies uncertainty |
+| C-IEL | Records and checks evidence and settlement |
+| Relational Internet / SETU | Transports information and connects participants |
+| Equilibria | Provides a potential payment and settlement unit where useful |
+
+For example, a future energy marketplace could use measured generation data, AI-assisted evidence checks, C-IEL receipts and Equilibria payments. Similar workflows could support farmer payments, verified supply chains, environmental incentives, scientific services and network resource payments. Healthcare and education could use verification without requiring a token at all.
+
+These are integration targets, not deployed end-to-end services. Public testnet contracts are live; production security, independent reporters, real demand, legal compliance, mainnet deployment and comparative energy/throughput benchmarks remain separate milestones. No price, investment return or purchasing-power stability is promised.
+
 ## Latest implementation: v0.7
 
 - [C-IEL monetary and transaction gate specification](docs/CIEL_V07.md):
