@@ -63,7 +63,10 @@ The deployment-side replay reported that both deployed runtime bytecodes
 matched the expected compiled runtime (including immutable values).
 At the first settlement receipt observation its block was not yet finalized;
 receipt success is not itself a finality proof. Explorer source-code
-verification and independently verified public test transfers remain pending.
+verification remains pending. The [first holder-to-holder ERC-20 transfer](https://sepolia.etherscan.io/tx/0x1f1cc5eae6d3a466a86662c22eb93ee6555c57b669c981ffd5a4a82117833d4f)
+succeeded: 1 tEQL7, block 12444911; two indexed holders, 999 and 1 tEQL7
+as implied by the indexed mint and transfer records. Finality was pending at
+observation. Native C-IEL settlement acceptance remains separate.
 The initial mint belongs to the test deployment account, not a final
 production founder or company allocation.
 
@@ -72,6 +75,17 @@ Never share recovery phrases or private keys. External security audit,
 external calibration and empirical economic validation remain necessary.
 No independent C-IEL consensus, production bridge or mainnet deployment
 is asserted; the v0.7 test script has no production deployment route.
+
+## Product acceptance and exact source verification
+
+- [Sepolia acceptance checklist and production gates](docs/SEPOLIA_PRODUCT_ACCEPTANCE.md).
+- [Exact source input generator](scripts/prepare_sepolia_source_verify.js) compares
+  rebuilt creation payloads against the archived deployment fingerprints before
+  emitting the two standard JSON verification inputs.
+- [Release negative controls](test/productionReadiness.test.js) cover quorum,
+  freshness, cap, allowance, transfer scope and stale-head handling.
+
+This is a testnet acceptance milestone, not a mainnet release.
 
 ## Preserved v0.6 evidence
 
