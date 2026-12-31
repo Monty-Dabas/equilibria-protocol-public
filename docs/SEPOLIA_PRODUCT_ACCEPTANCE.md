@@ -5,6 +5,10 @@ deployment, new mint, wallet signature or real ETH expenditure is enabled here.
 
 ## Current public evidence
 
+[Later read-only replay at finalized block 12448781](NATIVE_CIEL_ACCEPTANCE.md)
+confirmed the ordinary transfer below the finalized tip. Native receipt count
+was zero. The earlier confirmation counts below describe the original review.
+
 - [Token tracker](https://sepolia.etherscan.io/token/0x177d03a42a143bd4174998f2498401966041a412):
   indexed initial mint 1,000 tEQL7 and two holders after the first transfer.
 - [First holder-to-holder transfer](https://sepolia.etherscan.io/tx/0x1f1cc5eae6d3a466a86662c22eb93ee6555c57b669c981ffd5a4a82117833d4f):
@@ -47,7 +51,7 @@ redeploy. Distinguish exact local match from explorer acceptance.
 
 ## Live product acceptance sequence (Sepolia only)
 
-1. **Holder-to-holder transfer passed (receipt success, finality pending).** Verify token balance and deployed settlement asset against their known
+1. **Holder-to-holder transfer passed (subsequently checked below the finalized tip).** Verify token balance and deployed settlement asset against their known
    public addresses. Import tEQL7 in the test wallet. Send exactly 1 tEQL7
    from Account 2 to the owner-controlled Account 1, then check the receipt,
    participant addresses, token contract and balance deltas. Owner signs.

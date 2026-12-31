@@ -8,6 +8,12 @@ branch, with a separate capped test token (tEQL7) and settlement contract.
 No production tokens, financial offer, market value, price peg or
 purchasing-power stability are asserted.
 
+**[Read-only Sepolia settlement check](docs/NATIVE_CIEL_ACCEPTANCE.md) · 31 December 2026.**
+At finalized block 12448781 two providers agreed on zero native receipts,
+claims and escrow. The earlier 1 tEQL7 ERC-20 transfer succeeded. The native
+deposit → certified send → withdrawal remains pending.
+[Replay the pinned evidence](evidence/ciel/sepolia-12448781.json).
+
 ## Latest implementation: v0.7
 
 - [C-IEL monetary and transaction gate specification](docs/CIEL_V07.md):

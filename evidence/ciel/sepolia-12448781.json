@@ -1,0 +1,47 @@
+{
+  "data": {
+    "snapshot": {
+      "mode": "sepolia-finalized-ciel-snapshot",
+      "chainId": 11155111,
+      "settlement": "0xad3c6df363de19ca863adddc629f725eb15fc5e9",
+      "asset": "0x177d03a42a143bd4174998f2498401966041a412",
+      "records": [],
+      "checkpoint": {
+        "head": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "sequence": "0",
+        "claims": "0",
+        "vaultBalance": "0",
+        "block": "12448781",
+        "blockHash": "0xa623443c0eb160db36e4c504e4acc0cbf01ecd521d8837c62f0a521140a26500"
+      }
+    },
+    "entropy": "0",
+    "accounts": {
+      "0x242e2c2a02877c0cb8f1206ed4fa7781fe162532": {
+        "balance": "0",
+        "nextNonce": "0"
+      },
+      "0x27705dcd4fc493db163977bdd6b18080ed858e00": {
+        "balance": "0",
+        "nextNonce": "0"
+      }
+    },
+    "flows": []
+  },
+  "ordinary": {
+    "type": "ERC20_ONLY",
+    "tx": "0x1f1cc5eae6d3a466a86662c22eb93ee6555c57b669c981ffd5a4a82117833d4f",
+    "block": "12444911",
+    "blockHash": "0x250062ad41f8adf756d20feab328f2971141a45dd9106c43f8d677b7e056d684",
+    "from": "0x27705dcd4fc493db163977bdd6b18080ed858e00",
+    "to": "0x242e2c2a02877c0cb8f1206ed4fa7781fe162532",
+    "amount": "1000000000000000000",
+    "asset": "0x177d03a42a143bd4174998f2498401966041a412"
+  },
+  "result": {
+    "nativeSends": 0,
+    "surplus": "0",
+    "witness": null,
+    "complete": false
+  }
+}
