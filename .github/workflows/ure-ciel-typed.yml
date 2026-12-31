@@ -1,0 +1,24 @@
+name: URE C-IEL typed offline replay
+on: [push, pull_request]
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 7395555bbcca362abc59c07873c42e2aefee1aed
+          path: _ure_core
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/IEL-Information-Entropy-Ledger
+          ref: f80ac2d3ca40e9eacfb12128c4c8b961f2745dc8
+          path: _ure_iel
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: PYTHONPATH="$PWD/_ure_core:$PWD/_ure_iel" python -B recognition/ure_ciel_replay.py --verify
+      - run: PYTHONPATH="$PWD/_ure_core:$PWD/_ure_iel" python -OB recognition/ure_ciel_replay.py --verify
