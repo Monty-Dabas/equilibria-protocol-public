@@ -1,0 +1,22 @@
+{
+  "authorization": false,
+  "live_finality_verified": false,
+  "matched_legacy": true,
+  "negative_controls": 5,
+  "schema": "eql-ure-typed/1",
+  "synthetic": true,
+  "typed": {
+    "authorization": false,
+    "balances": {
+      "0x000000000000000000000000000000000000000c": "5",
+      "0x000000000000000000000000000000000000000d": "3"
+    },
+    "claims": "8",
+    "nonces": {
+      "0x000000000000000000000000000000000000000c": "2",
+      "0x000000000000000000000000000000000000000d": "1"
+    },
+    "pre_rank": 6,
+    "scalar_comparisons": 15
+  }
+}
