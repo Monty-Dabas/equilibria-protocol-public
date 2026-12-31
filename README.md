@@ -1,5 +1,7 @@
 # Equilibria — C-IEL v0.7
 
+**[31 December — offline native settlement acceptance](docs/CIEL_OFFLINE_ACCEPTANCE.md).** Exact Python replay of C-IEL balance, nonce, prebalance, entropy and SHA-256 ABI receipt commitments against a separately authenticated Sepolia checkpoint descriptor. Synthetic controls; no live finality, signature, transfer or deployment claim.
+
 **Public source release · tEQL7 and C-IEL settlement deployed on Sepolia · test-only.**
 
 Equilibria is an experimental evidence-governed currency and C-IEL settlement
